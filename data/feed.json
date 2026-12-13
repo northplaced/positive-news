@@ -1,10 +1,18 @@
 {
-  "generated_at": "2026-12-12T20:26:59.401273+00:00",
+  "generated_at": "2026-12-13T05:47:29.495368+00:00",
   "categories": [
     {
       "key": "tiede",
       "label": "Tiede",
       "entries": [
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
+          "title": "Avaruusteknologia | Yhdysvallat vei aseet avaruuteen, varustelu­kilpa kierto­radalla käynnistynyt",
+          "summary": "Yhdysvallat ilmoitti syksyllä vieneensä aseita avaruuteen. Muut avaruusvaltiot näyttävät seuraavan perässä.",
+          "link": "https://www.hs.fi/tiede/art-2000012467411.html",
+          "published": "Sat, 12 Dec 2026 19:00:00 GMT"
+        },
         {
           "outlet": "Helsingin Sanomat",
           "lang": "fi",
@@ -46,12 +54,20 @@
           "published": "Sun, 06 Dec 2026 19:00:00 GMT"
         },
         {
-          "outlet": "Helsingin Sanomat",
-          "lang": "fi",
-          "title": "Viikon eläin | Paratiisilinnulla on niin musta höyhen­asu, että se näyttää näkö­harhalta",
-          "summary": "Rusettiparatiisilinnulla on maailman mustin höyhenpeite. Se ei heijasta valoa lähes ollenkaan.",
-          "link": "https://www.hs.fi/tiede/art-2000012452103.html",
-          "published": "Sun, 06 Dec 2026 09:00:00 GMT"
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "Microsofti juht tehisaruagentidest: need räägivad omavahel salakeeles ja neil on üks väga kõhedakstegev eesmärk",
+          "summary": "Kujutlege tehisarusid, mis otsivad endale ise koostööpartnereid, vahetavad informatsiooni inimestele arusaamatus keeles ning hangivad oma tegevuseks vajalikke ressursse. Microsofti presidendi Brad Smithi hinnangul on osa sellisest tulevikust juba kätte jõudmas. Arvutiteadlaste aa",
+          "link": "https://pmo.ee/8599350",
+          "published": "Sun, 13 Dec 2026 07:26:00 +0200"
+        },
+        {
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "UUDISNÄDAL ⟩ Hõbedane Jefimova ja tühjad sünnitusmajad",
+          "summary": "Postimehe toimetuste kokkuvõte nädala tähtsamatest uudistest.",
+          "link": "https://pmo.ee/8599911",
+          "published": "Sun, 13 Dec 2026 05:50:00 +0200"
         },
         {
           "outlet": "Postimees",
@@ -84,22 +100,6 @@
           "summary": "Teadlased on tuvastanud silmatorkava muutuse globaalsetes põuamustrites alates 2000. aastast.",
           "link": "https://pmo.ee/8599303",
           "published": "Sat, 12 Dec 2026 09:35:00 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "TÄNA AJALOOS ⟩ Sündis väga oluline maalikunstnik",
-          "summary": "1863 – Sündis Edvard Munch, Norra kunstnik",
-          "link": "https://pmo.ee/4340597",
-          "published": "Sat, 12 Dec 2026 06:00:00 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "Kuidas püsivad seemnerakud naise kehas päevi elus? Teadlased avastasid salajase «ootetoa»",
-          "summary": "Inimese seemnerakud suudavad naise organismis elus püsida hämmastavalt kaua, oodates kannatlikult viljastumiseks sobivat hetke. Värske teadusuuring heidab valgust varjatud bioloogilisele mehhanismile, mis aitab mõista, kus ja kuidas need pisikesed ujujad päevi turvalist peidupaik",
-          "link": "https://pmo.ee/8599296",
-          "published": "Fri, 11 Dec 2026 18:00:00 +0200"
         }
       ]
     },
@@ -188,6 +188,14 @@
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
+          "title": "Petollisen arkinen tapa voi kerryttää rasvaa vatsaan",
+          "summary": "Arkiset tavat voivat vaivihkaa kasvattaa vyötärönympärystä.",
+          "link": "https://www.is.fi/terveys/art-2000012473237.html",
+          "published": "Sun, 13 Dec 2026 04:45:00 GMT"
+        },
+        {
+          "outlet": "Iltasanomat",
+          "lang": "fi",
           "title": "Kuinka hyvin tunnet sairauksien oireet? Testaa tietosi terveydestä – 10/10 on kova tulos",
           "summary": "Moniin sairauksiin liittyy tietynlaisia punalippuoireita.",
           "link": "https://www.is.fi/terveys/art-2000012435493.html",
@@ -226,12 +234,12 @@
           "published": "Fri, 11 Dec 2026 04:30:00 GMT"
         },
         {
-          "outlet": "Iltasanomat",
+          "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Neulo hittisukat oman elämänsä pantterille! Ammattilaisten salaisuus julki: näin teet upeaa kirjoneuletta",
-          "summary": "Tästä artikkelista näet Suuri Käsityö -lehden hittiohjeen: pantterisukat. Mukana on myös ammattilaisen neuvot siihen, miten kirjoneuleesta tulee upeaa ja miten voit tehdä villasukkiin astetta hienomman kantapään.",
-          "link": "https://www.is.fi/hyvaolo/art-2000012245853.html",
-          "published": "Thu, 10 Dec 2026 13:45:00 GMT"
+          "title": "Huolestuttava tulos: Tämän ultra­prosessoitu ruoka voi tehdä aivoille parissa viikossa",
+          "summary": "",
+          "link": "https://www.iltalehti.fi/elintavat/a/739d2da8-a952-4602-9499-49ed05939f2f?utm_source=rss",
+          "published": "Sun, 13 Dec 2026 07:30:17 +0200"
         },
         {
           "outlet": "Iltalehti",
@@ -272,14 +280,6 @@
           "summary": "",
           "link": "https://www.iltalehti.fi/terveysuutiset/a/94293ce2-b1d6-4f4f-a290-0043aa1915b8?utm_source=rss",
           "published": "Fri, 11 Dec 2026 11:01:28 +0200"
-        },
-        {
-          "outlet": "Iltalehti",
-          "lang": "fi",
-          "title": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy",
-          "summary": "",
-          "link": "https://www.iltalehti.fi/syopa/a/f56a7346-04e5-4eda-9f6a-419960089057?utm_source=rss",
-          "published": "Fri, 11 Dec 2026 08:55:26 +0200"
         },
         {
           "outlet": "Aamulehti",
@@ -476,50 +476,58 @@
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Nokia-areenassa uskomaton näky",
-          "summary": "Sveitsiläiset näyttivät Tampereella kannattamisen mallia.",
-          "link": "https://www.is.fi/salibandy/art-2000012475826.html",
-          "published": "Sat, 12 Dec 2026 20:26:00 GMT"
+          "title": "Häikäilemättömät temput pelikentillä jakavat mielipiteet: ”Revin pääsi irti”",
+          "summary": "Rappaajat, suunsoittajat ja ärsyttäjät yrittävät päästä jalkapallossa kaikin keinoin vastustajan ihon alle. Mitä eri keinoja provosointiin on?",
+          "link": "https://www.is.fi/jalkapallo/art-2000012433218.html",
+          "published": "Sun, 13 Dec 2026 05:15:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Nuoret Leijonat: joukkue julki – kohupelaaja Oscar Hemming mukana",
-          "summary": "Ville Mäntymaa nimesi miehistönsä.",
-          "link": "https://www.is.fi/jaakiekko/art-2000012475867.html",
-          "published": "Sat, 12 Dec 2026 20:17:00 GMT"
+          "title": "Dallasin suomalaiset järjestivät yhdeksän pisteen ilotulituksen! Aleksander Barkovista huima fakta",
+          "summary": "Dallasin suomalaiset olivat murskaavassa vireessä.",
+          "link": "https://www.is.fi/nhl/art-2000012475934.html",
+          "published": "Sun, 13 Dec 2026 04:20:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Kärpät on kyntänyt syvällä – nyt tuli kova julistus",
-          "summary": "Kärppien tuska helpotti Oulun jätti-illassa.",
-          "link": "https://www.is.fi/sm-liiga/art-2000012475836.html",
-          "published": "Sat, 12 Dec 2026 20:11:00 GMT"
+          "title": "Tyrmätty Esko Eerikäinen kertoo voinnistaan",
+          "summary": "Eerikäisen mukaan kaikki on hyvin.",
+          "link": "https://www.is.fi/urheilu/art-2000012475925.html",
+          "published": "Sat, 12 Dec 2026 23:26:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Norjalaistähti luikki karkuun – ”Hän on ärtynyt”",
-          "summary": "Kristine Stavås Skistadin sprinttikisa ei sujunut suunnitelmien mukaisesti. Finaali oli Linn Svahnin juhlaa.",
-          "link": "https://www.is.fi/maastohiihto/art-2000012475607.html",
-          "published": "Sat, 12 Dec 2026 19:58:00 GMT"
+          "title": "Nyt kulkee! NHL:n kohuhyökkääjä sai rinnalleen nuoren suomalaisen – heti paukkui tehoja",
+          "summary": "Suomalaishyökkääjällä kulkee.",
+          "link": "https://www.is.fi/nhl/art-2000012475914.html",
+          "published": "Sat, 12 Dec 2026 21:43:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Hurjaa draamaa Valioliigan huippu­ottelussa – videotuomari nousi pääosaan",
-          "summary": "Valioliigan huippuottelun loppuminuuteilla tarkasteltiin paljon videoita.",
-          "link": "https://www.is.fi/valioliiga/art-2000012475791.html",
-          "published": "Sat, 12 Dec 2026 19:42:00 GMT"
+          "title": "Raju tilanne Vaasassa: Esko Eerikäinen tyrmättiin",
+          "summary": "Esko Eerikäisen voimat ja kestävyys loppuivat nopeasti OG Ulla-Maijaa vastaan.",
+          "link": "https://www.is.fi/urheilu/art-2000012475807.html",
+          "published": "Sat, 12 Dec 2026 21:30:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Kommentti: Oulussa nähtiin harvinaista herkkua – hinta on järisyttävä",
-          "summary": "Kärpät teki sen, minkä NHL on unohtanut, kirjoittaa jääkiekkotoimittaja Sami Hoffrén.",
-          "link": "https://www.is.fi/sm-liiga/art-2000012475231.html",
-          "published": "Sat, 12 Dec 2026 18:56:00 GMT"
+          "title": "Venäjän lippua Lahdessa esitellyt mäkitähti palaa – Norjassa koruton reaktio",
+          "summary": "Venäläiset mäkihyppääjät palaavat maailmancupiin lähes viiden vuoden tauon jälkeen.",
+          "link": "https://www.is.fi/makihyppy/art-2000012475100.html",
+          "published": "Sat, 12 Dec 2026 20:48:00 GMT"
+        },
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
+          "title": "Terveys | Huippu­kuntoinen Katariina Laakkonen, 55, sai sydän­kohtauksen: oli tulkinnut oireensa väärin",
+          "summary": "Entisen huipputriathlonistin toipuminen sydänkohtauksesta on sujunut hyvin, ja viime viikolla hänet nähtiin Linnan juhlissa.",
+          "link": "https://www.hs.fi/urheilu/art-2000012466780.html",
+          "published": "Sun, 13 Dec 2026 00:00:00 GMT"
         },
         {
           "outlet": "Helsingin Sanomat",
@@ -562,12 +570,28 @@
           "published": "Sat, 12 Dec 2026 17:58:00 GMT"
         },
         {
-          "outlet": "Helsingin Sanomat",
+          "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "MM-salibandy | Suomen tähtihyökkääjä aivan poissa tolaltaan Nokia-areenan uumenissa: ”Surrealistinen olo”",
-          "summary": "Kahden maalin Aaro Astala ei kierrellyt. Suomen olisi pitänyt pystyä parempaan.",
-          "link": "https://www.hs.fi/urheilu/art-2000012475689.html",
-          "published": "Sat, 12 Dec 2026 17:35:00 GMT"
+          "title": "Tuntematon nainen todella kylmästä tuli ja hiihti sensaation – Suomalaismies vetelee taustalla naruista",
+          "summary": "",
+          "link": "https://www.iltalehti.fi/talviurheilu/a/ae908dcd-1df7-4cc7-9a15-d2f037fc8ddb?utm_source=rss",
+          "published": "Sun, 13 Dec 2026 07:30:22 +0200"
+        },
+        {
+          "outlet": "Iltalehti",
+          "lang": "fi",
+          "title": "Esko Eerikäinen tyrmättiin rajusti Vaasassa – Kertoo voinnistaan",
+          "summary": "",
+          "link": "https://www.iltalehti.fi/kamppailulajit/a/54c5e8fc-a1ca-4b4e-9478-9b3a3f6a12a2?utm_source=rss",
+          "published": "Sun, 13 Dec 2026 00:28:19 +0200"
+        },
+        {
+          "outlet": "Iltalehti",
+          "lang": "fi",
+          "title": "Ruotsalaisilta kylmä viesti Suomen MM-fiaskosta – ”Suoraan sanottuna”",
+          "summary": "",
+          "link": "https://www.iltalehti.fi/muutlajit/a/46435da1-610e-435d-bca7-1db59d746e10?utm_source=rss",
+          "published": "Sat, 12 Dec 2026 22:52:37 +0200"
         },
         {
           "outlet": "Iltalehti",
@@ -594,28 +618,36 @@
           "published": "Sat, 12 Dec 2026 21:34:21 +0200"
         },
         {
-          "outlet": "Iltalehti",
+          "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "Suomen supertähdellä mahdollisuus huimaan tilipäivään",
-          "summary": "",
-          "link": "https://www.iltalehti.fi/muutlajit/a/6d15c10c-dd8a-4642-9117-38b832e660be?utm_source=rss",
-          "published": "Sat, 12 Dec 2026 21:30:42 +0200"
+          "title": "Mikko Laakson hämmentävä vuorokausi päättyi katkerasti: ”Aika puulla päähän lyöty”",
+          "summary": "Nokian KrP:n Mikko Laakso kutsuttiin pikahälytyksellä MM-kisojen ratkaisupeleihin.",
+          "link": "https://www.aamulehti.fi/urheilu/art-2000012454501.html",
+          "published": "Sun, 13 Dec 2026 04:30:00 GMT"
         },
         {
-          "outlet": "Iltalehti",
+          "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "Jokereilla pimeni – Valmentajalta hämmentävää puhetta",
-          "summary": "",
-          "link": "https://www.iltalehti.fi/smliiga/a/ac83029e-455b-48b5-915f-22c38dca1bb0?utm_source=rss",
-          "published": "Sat, 12 Dec 2026 20:58:16 +0200"
+          "title": "Seuranta | Ilves joutui tiukille Kouvolassa sarjajumboa vastaan – Hattutempun tehnyt Lukáš Jašek ratkaisi jatkoajalla",
+          "summary": "Seurasimme KooKoon ja Ilveksen ottelua tässä jutussa.",
+          "link": "https://www.aamulehti.fi/liiga/art-2000012474426.html",
+          "published": "Sat, 12 Dec 2026 20:46:00 GMT"
         },
         {
-          "outlet": "Iltalehti",
+          "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "IL seurasi: HIFK:n ilta päättyi pettymykseen",
-          "summary": "",
-          "link": "https://www.iltalehti.fi/smliiga/a/29329ac0-4188-41cd-8f3f-ca9b301c2549?utm_source=rss",
-          "published": "Sat, 12 Dec 2026 16:49:28 +0200"
+          "title": "Ilveksen puolustaja ehti jo pelätä pidempää poissaoloa: \"Tunsi jo silloin, että huilia tulee\"",
+          "summary": "Sarjataulukon hännille jämähtänyt KooKoo pani Ilveksen tiukille, mutta tamperelaiset raapivat voiton jatkoajalla.",
+          "link": "https://www.aamulehti.fi/liiga/art-2000012474427.html",
+          "published": "Sat, 12 Dec 2026 20:45:00 GMT"
+        },
+        {
+          "outlet": "Aamulehti",
+          "lang": "fi",
+          "title": "Ruotsi jyräsi MM-finaaliin – sveitsiläiset laittoivat bileet pystyyn Nokia-areenassa",
+          "summary": "Sveitsiläiset näyttivät kannattamisen mallia Tampereella.",
+          "link": "https://www.aamulehti.fi/urheilu/art-2000012475908.html",
+          "published": "Sat, 12 Dec 2026 20:30:00 GMT"
         },
         {
           "outlet": "Aamulehti",
@@ -628,50 +660,34 @@
         {
           "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "Ilveksen puolustaja ehti jo pelätä pidempää poissaoloa: \"Tunsi jo silloin, että huilia tulee\"",
-          "summary": "Sarjataulukon hännille jämähtänyt KooKoo pani Ilveksen tiukille, mutta tamperelaiset raapivat voiton ja nousivat sarjan kärkeen.",
-          "link": "https://www.aamulehti.fi/liiga/art-2000012474427.html",
-          "published": "Sat, 12 Dec 2026 19:21:00 GMT"
-        },
-        {
-          "outlet": "Aamulehti",
-          "lang": "fi",
-          "title": "Seuranta | Ilves joutui tiukille Kouvolassa sarjajumboa vastaan – Hattutempun tehnyt Lukáš Jašek ratkaisi jatkoajalla",
-          "summary": "Seurasimme KooKoon ja Ilveksen ottelua tässä jutussa.",
-          "link": "https://www.aamulehti.fi/liiga/art-2000012474426.html",
-          "published": "Sat, 12 Dec 2026 19:12:00 GMT"
-        },
-        {
-          "outlet": "Aamulehti",
-          "lang": "fi",
           "title": "Kommentti | Tampere ehti jo piestä Malmön – sitten matkaan tuli odottamaton mutka",
           "summary": "MM-salibandyhuuma heräsi ja sammui hetkessä Nokia-areenassa, kirjoittaa Aamulehden toimittaja Mikko Pajala.",
           "link": "https://www.aamulehti.fi/urheilu/art-2000012475503.html",
           "published": "Sat, 12 Dec 2026 19:00:00 GMT"
         },
         {
-          "outlet": "Aamulehti",
-          "lang": "fi",
-          "title": "Tapparan värväys jäi Poriin muuttopuuhiin – Nestor Noiva osui heti vanhaa seuraansa vastaan",
-          "summary": "Tapparaan siirtynyt Nestor Noiva teki maalin toisessa pelissä putkeen.",
-          "link": "https://www.aamulehti.fi/liiga/art-2000012475624.html",
-          "published": "Sat, 12 Dec 2026 18:52:00 GMT"
-        },
-        {
-          "outlet": "Aamulehti",
-          "lang": "fi",
-          "title": "Kangasalan valttikortit vietiin kädestä jo ennen ottelua – Kuusamo sai vapaalipun cupin välierään",
-          "summary": "Kangasalta puuttui peräti neljä kuusikkopelaajaa, kun joukkue lähti Suomen mestarin kimppuun.",
-          "link": "https://www.aamulehti.fi/urheilu/art-2000012475285.html",
-          "published": "Sat, 12 Dec 2026 18:30:00 GMT"
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "UUDISNÄDAL ⟩ Hõbedane Jefimova ja tühjad sünnitusmajad",
+          "summary": "Postimehe toimetuste kokkuvõte nädala tähtsamatest uudistest.",
+          "link": "https://pmo.ee/8599911",
+          "published": "Sun, 13 Dec 2026 05:50:00 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "OTSEBLOGI ⟩ Henry Sildaru võitleb hooaja avaetapil poodiumikoha eest",
-          "summary": "Freestyle-suusataja Henry Sildaru alustas MK-hooaega USAs Breckenridge’is kvalifikatsiooni võiduga ning jahib täna pargisõidu finaalis poodiumikohta. Kell 21 algavat võistlust vahendab Postimees otseblogis.",
+          "title": "Tartu päästis Eesti klubide au, pealinnas võidutsesid lätlased",
+          "summary": "Eesti-Läti korvpalliliigas käis laupäeval väljakul kolm Eesti klubi, kellest ainsana teenis võidulisa Tartu Ülikool Maks & Moorits.",
+          "link": "https://pmo.ee/8600482",
+          "published": "Sat, 12 Dec 2026 23:16:41 +0200"
+        },
+        {
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "BLOGI ⟩ Kvalifikatsiooni võitnud Henry Sildaru jäi finaalis poodiumilt välja",
+          "summary": "Freestyle-suusataja Henry Sildaru alustas MK-hooaega USAs Breckenridge’is kvalifikatsiooni võiduga ning sai finaalis 6. koha. Postimees tegi võistlusest otseblogi.",
           "link": "https://pmo.ee/8600463",
-          "published": "Sat, 12 Dec 2026 21:49:00 +0200"
+          "published": "Sat, 12 Dec 2026 22:41:00 +0200"
         },
         {
           "outlet": "Postimees",
@@ -698,20 +714,20 @@
           "published": "Sat, 12 Dec 2026 18:42:00 +0200"
         },
         {
-          "outlet": "Postimees",
+          "outlet": "Õhtuleht",
           "lang": "et",
-          "title": "Kristjan Ilves: poodium Val di Fiemmes näitab, et teistel etappidel võiks veel paremini minna",
-          "summary": "Kahevõistleja Kristjan Ilves teenis laupäeval MK-sarja hooaja teise poodiumikoha, kui tuli Val di Fiemmes Gunderseni võistlusel kolmandaks. Tulemus on seda vägevam, et Ilvese jaoks on Val di Fiemme rada kõige ebameeldivam.",
-          "link": "https://pmo.ee/8600391",
-          "published": "Sat, 12 Dec 2026 18:17:26 +0200"
+          "title": "Kehva suutis parima noore vestist kümne küünega kinni hoida, aga jääb sellest pühapäeval (ilmselt) siiski ilma",
+          "summary": "Eesti senise hooaja parim meeslaskesuusataja Mark-Markos Kehva saab tänavu pidada vinget võitlust parima U23 sportlase vesti nimel. Seni on tema kõigil selja prügiseks teinud, kuid pühapäeval liigub see arvestatava tõenäosusega Poola koondisesse.",
+          "link": "https://www.ohtuleht.ee/sport/1173661/kehva-suutis-parima-noore-vestist-kumne-kuunega-kinni-hoida-aga-jaab-sellest-puhapaeval-ilmselt-siiski-ilma",
+          "published": "Sat, 12 Dec 2026 20:34:48 GMT"
         },
         {
-          "outlet": "Postimees",
+          "outlet": "Õhtuleht",
           "lang": "et",
-          "title": "Eesti suusatajate võistlus sai Davosi MK-etapil varakult läbi. Pulles: mingid asjad ei klapi",
-          "summary": "Šveitsis Davosis peetaval murdmaasuusatamise MK-etapil piirdusid kõik seitse Eesti suusatajat vabatehnikasprindis kvalifikatsiooniga.",
-          "link": "https://pmo.ee/8600357",
-          "published": "Sat, 12 Dec 2026 17:32:33 +0200"
+          "title": "TALISPORDIBLOGI | KAHJU! Henry Sildaru ei saanud reilidega sõbraks ja jäi hooaja avaetapil poodiumist kaugele",
+          "summary": "Järjekordsel talispordipäeval oli võistlustules suur hulk Eesti sportlasi. Nagu ikka, hoidis Õhtulehe talispordiblogi toimuval kätt pulsil!",
+          "link": "https://www.ohtuleht.ee/sport/1173630/talispordiblogi-kahju-henry-sildaru-ei-saanud-reilidega-sobraks-ja-jai-hooaja-avaetapil-poodiumist-kaugele",
+          "published": "Sat, 12 Dec 2026 20:30:49 GMT"
         },
         {
           "outlet": "Õhtuleht",
@@ -720,14 +736,6 @@
           "summary": "Iluuisutamise GP-finaalis naiste üksiksõidus neljanda koha saavutanud Niina Petrõkina oli pärast võistlust elevil, kuid tõdes, et vabakavas ei õnnestunud etteaste ideaalselt.",
           "link": "https://www.ohtuleht.ee/sport/1173662/petrokina-soojendusel-olid-mu-hupped-nii-korged-et-see-sokeeris-mind",
           "published": "Sat, 12 Dec 2026 20:22:26 GMT"
-        },
-        {
-          "outlet": "Õhtuleht",
-          "lang": "et",
-          "title": "TALISPORDIBLOGI | Henry Sildaru tegi avalaskumisel väiksed vead ja on neljandal kohal",
-          "summary": "Järjekordsel talispordipäeval on võistlustules suur hulk Eesti sportlasi. Nagu ikka, hoiab Õhtulehe talispordiblogi toimuval kätt pulsil!",
-          "link": "https://www.ohtuleht.ee/sport/1173630/talispordiblogi-henry-sildaru-tegi-avalaskumisel-vaiksed-vead-ja-on-neljandal-kohal",
-          "published": "Sat, 12 Dec 2026 19:47:47 GMT"
         },
         {
           "outlet": "Õhtuleht",
@@ -752,14 +760,6 @@
           "summary": "„See rada on niikuinii ääretult raske. Või õigemini öeldes brutaalne. Mis seal salata, olen siin sõitmist kogu aeg vihanud,“ kirjeldas kahevõistleja Kristjan Ilves Val di Fiemme murdmaatrassi. Ometi pani ta just seal kokku pingutuse, mis andis karjääri 14. MK-etapi poodiumikoha.",
           "link": "https://www.ohtuleht.ee/sport/1173652/kristjan-ilves-elu-vihatuimal-rajal-vendade-oftebrode-alistamisest-see-pilt-jaab-mulle-elu-lopuni-meelde",
           "published": "Sat, 12 Dec 2026 15:07:01 GMT"
-        },
-        {
-          "outlet": "Õhtuleht",
-          "lang": "et",
-          "title": "„Tean, et mind tambitakse ja kritiseeritakse!“ Joshua otsustas tiitlivöö nimel tütre sünni ja elu esimese kuu vahele jätta",
-          "summary": "Suurbritannia poksija Anthony Joshua võitis täna varahommikul suures vastasseisus kaasmaalast Tyson Furyt, aga mis hinnaga? Novembrikuus sündinud tütre elu esimese kuu hinnaga.",
-          "link": "https://www.ohtuleht.ee/sport/1173650/tean-et-mind-tambitakse-ja-kritiseeritakse-joshua-otsustas-tiitlivoo-nimel-tutre-sunni-ja-elu-esimese-kuu-vahele-jatta",
-          "published": "Sat, 12 Dec 2026 13:33:13 GMT"
         }
       ]
     },
@@ -818,18 +818,18 @@
         {
           "outlet": "Helsingin Sanomat",
           "lang": "fi",
-          "title": "Tulevaisuusraati | Työelämän pitää tulla nuoria vastaan: ”Ei ole sennuja ilman junnuja”",
-          "summary": "Kysyimme nuorilta vaikuttajilta: Viekö tekoäly nuorten työpaikat?",
-          "link": "https://www.hs.fi/kulttuuri/art-2000012470013.html",
-          "published": "Sat, 12 Dec 2026 18:00:00 GMT"
+          "title": "60-vuotias | Raakel Lignell on vaihtanut ammattia kerta toisensa jälkeen",
+          "summary": "Raakel Lignell on luonut nahkansa useasti.",
+          "link": "https://www.hs.fi/popkulttuuri/art-2000012436763.html",
+          "published": "Sun, 13 Dec 2026 05:22:00 GMT"
         },
         {
           "outlet": "Helsingin Sanomat",
           "lang": "fi",
-          "title": "60-vuotias | Raakel Lignell on vaihtanut ammattia kerta toisensa jälkeen",
-          "summary": "Raakel Lignell on luonut nahkansa useasti.",
-          "link": "https://www.hs.fi/popkulttuuri/art-2000012436763.html",
-          "published": "Sat, 12 Dec 2026 16:30:00 GMT"
+          "title": "Tulevaisuusraati | Työelämän pitää tulla nuoria vastaan: ”Ei ole sennuja ilman junnuja”",
+          "summary": "Kysyimme nuorilta vaikuttajilta: Viekö tekoäly nuorten työpaikat?",
+          "link": "https://www.hs.fi/kulttuuri/art-2000012470013.html",
+          "published": "Sat, 12 Dec 2026 18:00:00 GMT"
         },
         {
           "outlet": "Helsingin Sanomat",
@@ -862,6 +862,14 @@
           "summary": "Perusteellinen elämäkerta nostaa parrasvaloihin Suomen sotilastiedustelun tuntemattoman suurmiehen, Toivo Salokorven.",
           "link": "https://www.hs.fi/kulttuuri/art-2000012388585.html",
           "published": "Sat, 12 Dec 2026 13:00:00 GMT"
+        },
+        {
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "UUDISNÄDAL ⟩ Hõbedane Jefimova ja tühjad sünnitusmajad",
+          "summary": "Postimehe toimetuste kokkuvõte nädala tähtsamatest uudistest.",
+          "link": "https://pmo.ee/8599911",
+          "published": "Sun, 13 Dec 2026 05:50:00 +0200"
         },
         {
           "outlet": "Postimees",
@@ -902,14 +910,6 @@
           "summary": "Sel aastal on Eestit raputanud Rootsi vangid, kes Tartusse neile ebasoodsale pinnale redutama toodi. Aga kujutage ette, kui mõni retsidivist teil hoopis kodus elaks?",
           "link": "https://pmo.ee/8598265",
           "published": "Sat, 12 Dec 2026 10:23:00 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "«PINTSEL ON PARAS» ⟩ Peeter Mudist – mees, kes oskas maalida eimillestki midagi erakordset",
-          "summary": "Peeter Mudist võis tunde vaadata lillekimpu, oodata mere ääres jääminekut või leida mahajäetud meiereis midagi nii ilusat, et tahtis selle seintele maalida. Ta armastas igavust, kihutamist, Hiina muinasjutte ja Keila Rõõmu kaubamaja. Kui haigus oli temalt peaaegu täielikult võtnu",
-          "link": "https://pmo.ee/8596315",
-          "published": "Sat, 12 Dec 2026 09:21:00 +0200"
         },
         {
           "outlet": "Õhtuleht",
