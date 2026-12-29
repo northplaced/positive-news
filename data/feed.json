@@ -1,10 +1,18 @@
 {
-  "generated_at": "2026-12-29T00:01:23.421178+00:00",
+  "generated_at": "2026-12-29T13:20:04.550711+00:00",
   "categories": [
     {
       "key": "tiede",
       "label": "Tiede",
       "entries": [
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
+          "title": "Vuotavat ikenet | Hampaat irrottavaa sairautta esiintyy jo nuorilla aikuisilla",
+          "summary": "Nuuska ja nikotiinipussit koettelevat nuorten ikeniä. Vertavuotavaan purukalustoon mainostetaan erikoishammastahnaa, mutta näyttö ei ole kaksinen.",
+          "link": "https://www.hs.fi/tiede/art-2000012457135.html",
+          "published": "Tue, 29 Dec 2026 12:00:00 GMT"
+        },
         {
           "outlet": "Helsingin Sanomat",
           "lang": "fi",
@@ -46,12 +54,36 @@
           "published": "Wed, 23 Dec 2026 09:00:00 GMT"
         },
         {
-          "outlet": "Helsingin Sanomat",
-          "lang": "fi",
-          "title": "Unissakävely | Piritta Salmi pyöräili kypärä päässä Prismaan, osti omenaporan ja oli koko ajan unessa",
-          "summary": "Piritta Salmi saattaa unissaan tiskata, käydä kaupassa tai ajaa pyörällä, eikä hänellä ole aamulla mitään muistikuvaa. Ulkopuolinen tuskin huomaa, että hän nukkuu. Neurologi kertoo, miten näin monimutkainen toiminta unessa voi onnistua.",
-          "link": "https://www.hs.fi/tiede/art-2000012449440.html",
-          "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "Horoskoopidel siiski on võime midagi ennustada – aga see ei tulene planeetide seisust vaid palju lihtsamast asjast",
+          "summary": "Need, kes olid oma klassis ühed noorimad, mäletavad tõenäoliselt, kui palju tundus sõltuvat nende sünnipäevast. Mõned nende eakaaslased olid peaaegu aasta vanemad.",
+          "link": "https://teadus.postimees.ee/8606979/horoskoopidel-siiski-on-voime-midagi-ennustada-aga-see-ei-tulene-planeetide-seisust-vaid-palju-lihtsamast-asjast",
+          "published": "Tue, 29 Dec 2026 13:44:00 +0200"
+        },
+        {
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "OpenAI on müünud salaja ning valitutele ligipääsu väga võimsatele mudelitele – see pole üldse odav lõbu",
+          "summary": "Kui soovida ligipääsu OpenAI kõige uuenduslikumatele tehisintellektimudelitele, peab arvestama väga suurte kulutustega.",
+          "link": "https://teadus.postimees.ee/8606855/openai-on-muunud-salaja-ning-valitutele-ligipaasu-vaga-voimsatele-mudelitele-see-pole-uldse-odav-lobu",
+          "published": "Tue, 29 Dec 2026 11:51:00 +0200"
+        },
+        {
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "SEISUKOHT ⟩ Mis oleks saanud matemaatikageenius Gaussist, kui tal olnuks koolis nutitelefon?",
+          "summary": "Kujutlegem matemaatikat hiiglasliku linnana, kus tehisaru on korraga tööle pannud miljonid ehitusbrigaadid. Uusi teoreeme sünnib ja seni lahendamata probleemidele leitakse vastuseid, kuid tervikpildi mõistmine muutub üha keerulisemaks. Inimese ülesanne selles kiiresti muutuvas ma",
+          "link": "https://teadus.postimees.ee/8608438/seisukoht-mis-oleks-saanud-matemaatikageenius-gaussist-kui-tal-olnuks-koolis-nutitelefon",
+          "published": "Tue, 29 Dec 2026 10:15:00 +0200"
+        },
+        {
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "Claude tehisaru tegi bioloogias tuhandeid võimalikke teadusavastusi – neid tuleb nüüd kontrollima hakata",
+          "summary": "Bioloogid ja Claude’i tehisaru agendid analüüsisid avalikke genoomiandmeid ning jõudsid tuhandete uute bioloogiliste juhtlõngadeni. Teadlastele katsetamiseks mõeldud avatud hüpoteeside kataloogi toetamiseks käivitati kuni saja miljoni dollari suurune programm.",
+          "link": "https://teadus.postimees.ee/8605182/claude-tehisaru-tegi-bioloogias-tuhandeid-voimalikke-teadusavastusi-neid-tuleb-nuud-kontrollima-hakata",
+          "published": "Tue, 29 Dec 2026 08:53:00 +0200"
         },
         {
           "outlet": "Postimees",
@@ -68,38 +100,6 @@
           "summary": "Aastakümnete tagune harjumus märkida sünniaastaid vaid kahe numbriga tekitab arvutisüsteemides siiani kummalisi tõrkeid. Nii seisis 103-aastane britt lennule registreerides silmitsi ootamatu takistusega, sest süsteem pidas teda väärika eaka asemel kolmeaastaseks lapseks.",
           "link": "https://teadus.postimees.ee/8607657/video-lisatud-lennufirma-keelas-saja-aastasel-mehel-uksi-lennata-sest-pidas-teda-mudilaseks",
           "published": "Mon, 28 Dec 2026 19:15:00 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "Peenosakesed atmosfääris lämmatavad sõna otseses mõttes elu aluseid",
-          "summary": "Süsinikdioksiidi sisalduse suurenemine atmosfääris võib ergutada taimede kasvu, kuid sellel looduslikul tagasisidemehhanismil on ootamatu vastane. Teadlased avastasid, et üks laialt levinud õhusaaste liik häirib taimede kevadist arengut suures osas maailmast. Mõju avaldub nii üks",
-          "link": "https://teadus.postimees.ee/8607660/peenosakesed-atmosfaaris-lammatavad-sona-otseses-mottes-elu-aluseid",
-          "published": "Mon, 28 Dec 2026 17:24:00 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "Inimeste käele lisati kuues sõrm ja nende aju muutus – loe, milliseks",
-          "summary": "Mis juhtuks, kui inimese käel oleks viie sõrme asemel kuus? Cambridge'i teadlased otsustasid seda robotpöidla abil katseliselt uurida ning jälgisid ühtlasi katsealuste ajus toimuvaid muutusi. Eriti üllatavaks osutus asjaolu, et tehissõrmel puudus otsene ühendus inimese närvisüste",
-          "link": "https://teadus.postimees.ee/8606978/inimeste-kaele-lisati-kuues-sorm-ja-nende-aju-muutus-loe-milliseks",
-          "published": "Mon, 28 Dec 2026 07:11:00 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "TÄNA AJALOOS ⟩ Esimesed teleskoopvaatlused näitasid uue planeedi olemasolu",
-          "summary": "1612 – Galileo Galilei vaatles esimesena Neptuuni, pidades seda kinnistäheks.",
-          "link": "https://teadus.postimees.ee/4356961/tana-ajaloos-esimesed-teleskoopvaatlused-naitasid-uue-planeedi-olemasolu",
-          "published": "Mon, 28 Dec 2026 06:00:00 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "Appi! USA ravimiamet on heaks kiitnud klooripõhise valgendi kasutamise vähiravi katsetes",
-          "summary": "Aine, mida kasutatakse tööstuses desinfitseerimiseks, võib peagi jõuda eksperimentaalse vähiravi käigus inimeste organismi. Meetodi eestvedaja nimetab seda läbimurdeliseks teraapiaks, kuid varasemad katsed pole andnud paljutõotavaid tulemusi. Ajalehe Guardian andmetel on USA toid",
-          "link": "https://teadus.postimees.ee/8606973/appi-usa-ravimiamet-on-heaks-kiitnud-klooripohise-valgendi-kasutamise-vahiravi-katsetes",
-          "published": "Sun, 27 Dec 2026 16:16:00 +0200"
         }
       ]
     },
@@ -196,6 +196,30 @@
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
+          "title": "Uusi havainto ADHD:sta ja muisti­sairauden vaarasta",
+          "summary": "ADHD on mahdollisesti yhteydessä suurentuneeseen dementian riskiin.",
+          "link": "https://www.is.fi/terveys/art-2000012504976.html",
+          "published": "Tue, 29 Dec 2026 10:15:00 GMT"
+        },
+        {
+          "outlet": "Iltasanomat",
+          "lang": "fi",
+          "title": "Outo oire jalassa voi olla hälytys­merkki – näitä oireita ei kannata ohittaa",
+          "summary": "Nämä oireet vaativat nopeaa toimintaa.",
+          "link": "https://www.is.fi/terveys/art-2000012500207.html",
+          "published": "Tue, 29 Dec 2026 05:15:00 GMT"
+        },
+        {
+          "outlet": "Iltasanomat",
+          "lang": "fi",
+          "title": "Lisää lautaselle yhtä ainetta 50 grammaa päivässä – huikea muutos jo kolmessa kuukaudessa: paino, kolesteroli ja vatsa­rasva alas",
+          "summary": "Yksi pieni muutos ruokavaliossa voi pudottaa painoa ja parantaa veriarvoja jo kolmessa kuukaudessa. Ruoka-aine on suomalaisille tuttu, mutta asiantuntijan mukaan monen meistä pitäisi syödä sitä selvästi enemmän. Ainetta on helppo lisätä lautaselle jo vaikkapa aamupalalla.",
+          "link": "https://www.is.fi/terveys/art-2000012500786.html",
+          "published": "Tue, 29 Dec 2026 04:00:00 GMT"
+        },
+        {
+          "outlet": "Iltasanomat",
+          "lang": "fi",
           "title": "Tämä silmä­ongelma on yleistynyt Euroopassa",
           "summary": "Silmissä näyttää tapahtuneen rakenteellinen muutos.",
           "link": "https://www.is.fi/terveys/art-2000012504979.html",
@@ -218,28 +242,20 @@
           "published": "Mon, 28 Dec 2026 04:15:00 GMT"
         },
         {
-          "outlet": "Iltasanomat",
+          "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Kuinka monta päivää samoja sukkia voi käyttää? Lääkärin vastaus voi yllättää",
-          "summary": "Sukkia ei välttämättä tarvitse vaihtaa päivittäin. Yhdestä asiasta lääkäri ei kuitenkaan tinkisi.",
-          "link": "https://www.is.fi/terveys/art-2000012479113.html",
-          "published": "Sun, 27 Dec 2026 12:00:00 GMT"
+          "title": "Hus varoittaa: Maastossa voi vaania vuoden­vaihteessa vaarallinen ansa",
+          "summary": "",
+          "link": "https://www.iltalehti.fi/terveysuutiset/a/0ad791f9-816f-4fd2-88a2-46baa3d2ba86?utm_source=rss",
+          "published": "Tue, 29 Dec 2026 11:00:56 +0200"
         },
         {
-          "outlet": "Iltasanomat",
+          "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Alzheimerin taudin ensimmäinen merkki, jonka läheiset huomaavat",
-          "summary": "Suomessa diagnosoidaan muistisairaus noin 23 000 ihmisellä vuosittain, mutta merkittävä osa tapauksista jää myös tunnistamatta.",
-          "link": "https://www.is.fi/terveys/art-2000012489475.html",
-          "published": "Sun, 27 Dec 2026 04:45:00 GMT"
-        },
-        {
-          "outlet": "Iltasanomat",
-          "lang": "fi",
-          "title": "Katso, kuinka kauan muilla kestää saada orgasmi – yksi ikä­ryhmä erottuu",
-          "summary": "Yksi ikäryhmä näyttäytyy erityisen nopeana orgasmin saajana.",
-          "link": "https://www.is.fi/seksi-parisuhde/art-2000012373268.html",
-          "published": "Sat, 26 Dec 2026 17:30:00 GMT"
+          "title": "ADHD:sta paljastui huolestuttava yhteys",
+          "summary": "",
+          "link": "https://www.iltalehti.fi/terveysuutiset/a/c79e8bb0-c75b-4389-ab90-5c6e8bbb2dfa?utm_source=rss",
+          "published": "Tue, 29 Dec 2026 06:30:28 +0200"
         },
         {
           "outlet": "Iltalehti",
@@ -272,22 +288,6 @@
           "summary": "",
           "link": "https://www.iltalehti.fi/elintavat/a/8cfb43ce-21a1-4c5e-a9ee-dcedc4b45224?utm_source=rss",
           "published": "Mon, 28 Dec 2026 12:46:14 +0200"
-        },
-        {
-          "outlet": "Iltalehti",
-          "lang": "fi",
-          "title": "Satu, 44, pudotti 40 kiloa ja sai elämänsä takaisin – Näin hän sen teki: Yksi tärkeä neuvo",
-          "summary": "",
-          "link": "https://www.iltalehti.fi/elintavat/a/6ae17a6e-89a0-4d40-98a1-b8546c675078?utm_source=rss",
-          "published": "Mon, 28 Dec 2026 10:00:38 +0200"
-        },
-        {
-          "outlet": "Iltalehti",
-          "lang": "fi",
-          "title": "Nämä 3 merkkiä kasvoissa paljastavat, että syöt liikaa sokeria",
-          "summary": "",
-          "link": "https://www.iltalehti.fi/elintavat/a/76fb1cea-88a9-401e-95fd-e79d46927c7f?utm_source=rss",
-          "published": "Mon, 28 Dec 2026 06:30:12 +0200"
         },
         {
           "outlet": "Aamulehti",
@@ -340,50 +340,50 @@
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "Soe või külm vesi? Eksperdid avaldavad, millise temperatuuriga vett peaks jooma",
-          "summary": "Sotsiaalmeedias kogub populaarsust harjumus juua päeva jooksul sooja või kuuma vett. Sellele omistatakse mitmesuguseid tervisekasusid alates paremast seedimisest ja väiksemast kõhupuhitusest kuni säravama naha ja parema uneni. Ekspertide sõnul napib aga teaduslikke tõendeid, mis ",
-          "link": "https://tervis.postimees.ee/8608484/soe-voi-kulm-vesi-eksperdid-avaldavad-millise-temperatuuriga-vett-peaks-jooma",
-          "published": "Mon, 28 Dec 2026 20:00:00 +0200"
+          "title": "ÜLEVAADE ⟩ Need 2026. aasta otsused mõjutavad Eesti perearstiabi, ravivõimalusi ja toetusi",
+          "summary": "Kiirem esmane nõustamine perearstikeskuses, paindlikum vanemahüvitis, geeniandmete kasutuselevõtt ennetuses ja terviseteejuhi reformi algus. 2026. aasta tõi Eesti tervishoidu ja sotsiaalvaldkonda rea samme, mille eesmärk on hoida inimesed kauem tervena ja iseseisvana.",
+          "link": "https://tervis.postimees.ee/8609075/ulevaade-need-2026-aasta-otsused-mojutavad-eesti-perearstiabi-ravivoimalusi-ja-toetusi",
+          "published": "Tue, 29 Dec 2026 15:00:00 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "Miks tunneme end jaanuaris paremini kui pühade ajal? Teadlased leidsid olulise põhjuse",
-          "summary": "Aasta lõpp peaks tooma rahu, puhkust ja rõõmsaid kohtumisi lähedastega, kuid miljonite inimeste jaoks lõpeb piduderalli hoopis kurnatuse ja kehva tujuga. Värske teadusuuring paljastab, mis selle aasta oodatuima perioodi tegelikult ära rikub.",
-          "link": "https://tervis.postimees.ee/8608391/miks-tunneme-end-jaanuaris-paremini-kui-puhade-ajal-teadlased-leidsid-olulise-pohjuse",
-          "published": "Mon, 28 Dec 2026 18:00:00 +0200"
+          "title": "USA kaalub keelatud ainega depressiooniravimi lubamist, Euroopa panustab uuringusse miljoneid",
+          "summary": "Psühhedeelsetel ainetel põhinevad teraapiad on liikumas teaduslaboritest ametlikku meditsiini. Samal ajal kui Ameerika Ühendriigid valmistuvad ajalooliseks otsuseks uue depressiooniravimi kohta, koguvad sarnased uuringud hoogu ka Euroopas.",
+          "link": "https://tervis.postimees.ee/8608547/usa-kaalub-keelatud-ainega-depressiooniravimi-lubamist-euroopa-panustab-uuringusse-miljoneid",
+          "published": "Tue, 29 Dec 2026 12:59:45 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "Silmaarstid hoiatavad: Tervisekassa kärbe sunnib teise silma uuringuks uuesti arsti juurde tulema",
-          "summary": "Valitsus arutab homme, 29. detsembril, tervishoiu rahastamise muudatusi, mille kohaselt väheneks silmaravi raha 7,64 miljoni euro võrra aastas ehk ligi 16 protsenti oftalmoloogia 2025. aasta eelarvest. Tervisekassa ei ole Eesti Oftalmoloogide Seltsile muudatuste mõjuanalüüsi tutv",
-          "link": "https://tervis.postimees.ee/8608409/silmaarstid-hoiatavad-tervisekassa-karbe-sunnib-teise-silma-uuringuks-uuesti-arsti-juurde-tulema",
-          "published": "Mon, 28 Dec 2026 14:49:33 +0200"
+          "title": "Tervisekassa suunab 17 miljonit eurot alarahastatud raviteenustesse",
+          "summary": "Eesti tervishoius ootavad 2027. aastal ees rahastamismuudatused, mille eesmärk on suunata ravikindlustuse raha senisest täpsemalt tegelikele ravivajadustele. Radioloogiliste uuringute ja silmaraviteenuste eest makstav tasu väheneb, kuid tervisekassa kinnitusel ei vähene nende tee",
+          "link": "https://tervis.postimees.ee/8608966/tervisekassa-suunab-17-miljonit-eurot-alarahastatud-raviteenustesse",
+          "published": "Tue, 29 Dec 2026 11:36:19 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "HUBASUSE HIND ⟩ Levinud pühadeharjumus võib muuta toaõhu tervisele ohtlikuks",
-          "summary": "Hubane pühadeootus täidab kodud vürtside, okaspuude ja lõhnaküünalde aroomiga, kuid teadlased tunnevad selle nähtamatu keemiakokteili pärast üha suuremat muret. Värsked uuringud näitavad, et igapäevased lõhnatooted võivad kodust siseõhku ja meie tervist mõjutada ootamatul viisil.",
-          "link": "https://tervis.postimees.ee/8608234/hubasuse-hind-levinud-puhadeharjumus-voib-muuta-toaohu-tervisele-ohtlikuks",
-          "published": "Mon, 28 Dec 2026 14:00:00 +0200"
+          "title": "Uuest aastast saab hüvitise ligi sada uut meditsiiniseadet, kuid osa tooteid kaob loetelust",
+          "summary": "Alates 1. jaanuarist täieneb Tervisekassa hüvitatavate meditsiiniseadmete loetelu 98 uue tootega ning silikoonplaastrite ja -geelide omaosalus langeb 50 protsendilt 10 protsendile. Samuti ootavad uuest aastast ees mitmed olulised muudatused seadmete, sealhulgas individuaalsete ta",
+          "link": "https://tervis.postimees.ee/8608848/uuest-aastast-saab-huvitise-ligi-sada-uut-meditsiiniseadet-kuid-osa-tooteid-kaob-loetelust",
+          "published": "Tue, 29 Dec 2026 10:00:00 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "TOP 20 ⟩ Mida arstid ise ei söö, milliseid vitamiine ei tasu hommikul võtta ja mis suurendab vähiriski?",
-          "summary": "Millised terviseteemad panid inimesi 2026. aastal kõige rohkem lugema, kaasa mõtlema ja muretsema? Postimehe terviseportaali tänavune loetuimate lugude edetabel toob kokku nii teadlaste ootamatud avastused, arstide olulised hoiatused kui ka inimeste isiklikud ja südantliigutavad ",
-          "link": "https://tervis.postimees.ee/8605344/top-20-mida-arstid-ise-ei-soo-milliseid-vitamiine-ei-tasu-hommikul-votta-ja-mis-suurendab-vahiriski",
-          "published": "Mon, 28 Dec 2026 11:26:13 +0200"
+          "title": "UURING ⟩ Mälu kadumise vastu võib kaitsta üks seni vähe uuritud omadus",
+          "summary": "Alzheimeri tõvega seotud bioloogilised muutused ajus ei tähenda veel paratamatult mälu ja vaimsete võimete kadu. Itaalia teadlaste värske uuring tõi esile seni vähe tähelepanu pälvinud teguri, mis võib aidata osal kõrge riskiga inimestest dementsusest pääseda.",
+          "link": "https://tervis.postimees.ee/8608483/uuring-malu-kadumise-vastu-voib-kaitsta-uks-seni-vahe-uuritud-omadus",
+          "published": "Tue, 29 Dec 2026 08:00:00 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "SUUR UURING ⟩ Üks raviotsus keskeas aitab kaitsta meeste südant veel 30 aastat hiljem",
-          "summary": "Kas keskeas alustatud kolesterooliravi suudab hoida südamehaigused eemal ka aastakümneid hiljem? Seni pikim omataoline järeluuring annab kõrge kolesteroolitasemega meestele lootustandva vastuse.",
-          "link": "https://tervis.postimees.ee/8606522/suur-uuring-uks-raviotsus-keskeas-aitab-kaitsta-meeste-sudant-veel-30-aastat-hiljem",
-          "published": "Mon, 28 Dec 2026 08:00:00 +0200"
+          "title": "Perearst Sergey Saadi: iga teine patsient kurdab minu juurde tulles sama asja",
+          "summary": "Perearsti ja ennetava meditsiini arsti dr Sergey Saadi sõnul pöörduvad patsiendid üha sagedamini tema vastuvõtule, sest nad ei ole saanud piisavalt selgitusi oma tervisenäitajate kohta. Tema hinnangul keskendub praegune tervishoiusüsteem juba tekkinud probleemide lahendamisele, s",
+          "link": "https://tervis.postimees.ee/8608488/perearst-sergey-saadi-iga-teine-patsient-kurdab-minu-juurde-tulles-sama-asja",
+          "published": "Tue, 29 Dec 2026 07:00:00 +0200"
         },
         {
           "outlet": "Õhtuleht",
@@ -442,26 +442,17 @@
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "Põlevkivi töötlemisele kehtestatakse mitmeid uusi nõudeid",
-          "summary": "Kliimaminister Erkki Keldo (RE) kinnitas põlevkivi ja põlevkiviõli tootmisel tekkivate gaaside põletamisel uued keskkonnanõuded, mis täiendavad omakorda Euroopa Liidu poolseid Eestile peale pandud kohustusi.",
-          "link": "https://www.postimees.ee/majandus/8608392/polevkivi-tootlemisele-kehtestatakse-mitmeid-uusi-noudeid",
-          "published": "Mon, 28 Dec 2026 20:55:00 +0200"
+          "title": "UURING ⟩ Kas näojooned määravad, kui palju meik naise välimust muudab?",
+          "summary": "Mõnele naisele näib loodus olevat kinkinud justkui ideaalsed näojooned, teine püüab aga jumestuse abil oma parimaid külgi esile tuua. Kas meigi mõju sõltub sellest, milliste näojoontega on inimene sündinud? Jaapani teadlased võtsid selle küsimuse luubi alla ning jõudsid üllatava ",
+          "link": "https://naine.postimees.ee/8608499/uuring-kas-naojooned-maaravad-kui-palju-meik-naise-valimust-muudab",
+          "published": "Tue, 29 Dec 2026 13:00:00 +0200"
         }
       ]
     },
     {
       "key": "yhteiso",
       "label": "Yhteisö ja hyvät teot",
-      "entries": [
-        {
-          "outlet": "Õhtuleht",
-          "lang": "et",
-          "title": "KAHJU KÜLL, AGA HEA MEEL KA: „Jõulutunneli“ saak jõuab ühe ülikooli rahapatta",
-          "summary": "ETV heategevussaade „Jõulutunnel“ kogus raskustes üliõpilaste toetuseks kokku pea 210 000 eurot, ent stipendiumile saavad kandideerida vaid Tartu ülikooli õppurid. Kas teistes kõrgkoolides polegi puudustkannatavaid tudengeid?",
-          "link": "https://www.ohtuleht.ee/1174692/kahju-kull-aga-hea-meel-ka-joulutunneli-saak-jouab-uhe-ulikooli-rahapatta",
-          "published": "Mon, 28 Dec 2026 17:47:00 GMT"
-        }
-      ]
+      "entries": []
     },
     {
       "key": "uudet_yritykset",
@@ -484,242 +475,250 @@
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "F1:stä mätkähti jymyuutinen",
-          "summary": "Christian Horner on taas F1-sarjan polttopisteessä.",
-          "link": "https://www.is.fi/formula1/art-2000012507010.html",
-          "published": "Mon, 28 Dec 2026 21:03:00 GMT"
+          "title": "USA:n NHL-lupaukselta pöyhkeää puhetta Nuorten Leijonien superketjusta",
+          "summary": "USA lähtee todella itsevarmana Suomen kimppuun.",
+          "link": "https://www.is.fi/jaakiekko/art-2000012507059.html",
+          "published": "Tue, 29 Dec 2026 12:09:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Nuorten Leijonien kapteeni puuttui suomalaisyllättäjän puheisiin MM-areenan uumenissa: ”Niin sinä kivenkovaan väitit!”",
-          "summary": "Kapteeni ei antanut Anttoni Urosen puhua ihan mitä sattuu.",
-          "link": "https://www.is.fi/jaakiekko/art-2000012506902.html",
-          "published": "Mon, 28 Dec 2026 20:19:00 GMT"
+          "title": "Jade, 33, teki käsittämättömän leuanvetoennätyksen",
+          "summary": "Jade Henderson murskasi leuanvetoennätyksen.",
+          "link": "https://www.is.fi/urheilu/art-2000012507484.html",
+          "published": "Tue, 29 Dec 2026 11:51:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Tapparassa tapahtuu nyt kummia – vastustajan valmentaja puhisi",
-          "summary": "Kiekko-Espoon leirissä korpesi päätöserän tuomariratkaisu.",
-          "link": "https://www.is.fi/sm-liiga/art-2000012506943.html",
-          "published": "Mon, 28 Dec 2026 19:51:00 GMT"
+          "title": "Jimi Salo tienasi jo amiksessa yli 10 000 euroa kuukaudessa – nyt 20-vuotiaana hän on miljonääri",
+          "summary": "Jimi Salo, 20, elää unelmaansa pelitähtenä ja on vuodessa 200 päivää pois kotoa. Nyt hän kertoo, millaista työ oikeasti on ja mitä se vaatii.",
+          "link": "https://www.is.fi/pelaaminen/art-2000012447263.html",
+          "published": "Tue, 29 Dec 2026 11:28:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Oliver, 8, sai unelmiensa joululahjan – sitten Erling Haaland ilmesty kommentti­kenttään ja some räjähti",
-          "summary": "Joulusta tuli ikimuistoinen.",
-          "link": "https://www.is.fi/jalkapallo/art-2000012506892.html",
-          "published": "Mon, 28 Dec 2026 19:08:00 GMT"
+          "title": "Tappara vuokraa puolustajan Jukureihin",
+          "summary": "Iivari Räsänen viettää tammikuun Mikkelissä.",
+          "link": "https://www.is.fi/sm-liiga/art-2000012508101.html",
+          "published": "Tue, 29 Dec 2026 11:03:00 GMT"
         },
         {
           "outlet": "Iltasanomat",
           "lang": "fi",
-          "title": "Maailman futistähdet hullaantuvat Lapin ”satumetsistä” – tämä on parasta ruokapöydässä",
+          "title": "Kuubalainen Sadiel, 28, oli töissä Helsingissä kuullessaan USA:n iskusta – ”Olin shokissa”",
+          "summary": "Sadiel Hortan ensimmäinen reaktio oli tavoittaa Havannassa asuva perhe.",
+          "link": "https://www.is.fi/nyrkkeily/art-2000012507463.html",
+          "published": "Tue, 29 Dec 2026 10:20:00 GMT"
+        },
+        {
+          "outlet": "Iltasanomat",
+          "lang": "fi",
+          "title": "Kylian Mbappé: uusi rakas",
+          "summary": "Jalkapallotähden romanssi on totta.",
+          "link": "https://www.is.fi/jalkapallo/art-2000012507515.html",
+          "published": "Tue, 29 Dec 2026 09:45:00 GMT"
+        },
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
+          "title": "Ennätykset | Australialainen poliisi Jade Henderson veti 5 011 leukaa 12 tunnissa",
+          "summary": "Henderson ylitti aiemman ennätyksensä 545 leualla.",
+          "link": "https://www.hs.fi/urheilu/art-2000012508373.html",
+          "published": "Tue, 29 Dec 2026 12:29:00 GMT"
+        },
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
+          "title": "Jalkapallo | Sivusto: HJK lainaamassa englantilaisen maalivahdin",
+          "summary": "Joe Walsh on tulossa Helsinkiin, kertoo West London Sport.",
+          "link": "https://www.hs.fi/urheilu/art-2000012507997.html",
+          "published": "Tue, 29 Dec 2026 11:09:00 GMT"
+        },
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
+          "title": "Matkailu | Maailman futistähdet hullaantuivat Lapin ”satumetsistä”",
           "summary": "Lapin kaunis talviluonto ja oma rauha houkuttelevat maailmantähtiä Pohjois-Suomeen, matkailualan työntekijät arvioivat.",
-          "link": "https://www.is.fi/jalkapallo/art-2000012505106.html",
-          "published": "Mon, 28 Dec 2026 18:17:00 GMT"
-        },
-        {
-          "outlet": "Iltasanomat",
-          "lang": "fi",
-          "title": "Oscar Hemming: Hurjaa suitsutusta Pohjois-Amerikassa",
-          "summary": "Oscar Hemmingin itseluottamus on kohdallaan.",
-          "link": "https://www.is.fi/jaakiekko/art-2000012506783.html",
-          "published": "Mon, 28 Dec 2026 17:45:00 GMT"
+          "link": "https://www.hs.fi/urheilu/art-2000012507394.html",
+          "published": "Tue, 29 Dec 2026 09:52:00 GMT"
         },
         {
           "outlet": "Helsingin Sanomat",
           "lang": "fi",
-          "title": "Terveys | Mårten Boström puhuu syövästä, koska tahtoo auttaa muita",
-          "summary": "Pelottava sairaus kulutti mutta opetti myös uutta Mårten Boströmille.",
-          "link": "https://www.hs.fi/urheilu/art-2000012486261.html",
-          "published": "Tue, 29 Dec 2026 00:00:00 GMT"
+          "title": "Hiihto | Kaksi suomalaishiihtäjää jää pois Tour de Skiltä",
+          "summary": "Ristomatti Hakola ja Tiia Olkkonen joutuvat vetäytymään.",
+          "link": "https://www.hs.fi/urheilu/art-2000012507606.html",
+          "published": "Tue, 29 Dec 2026 08:46:00 GMT"
         },
         {
           "outlet": "Helsingin Sanomat",
           "lang": "fi",
-          "title": "Jääkiekko | HIFK hävisi, Ilari Melart tilitti SM-liigan tilaa MTV:n haastattelussa",
-          "summary": "SM-liigan kaukaloissa ja kabineteissa käydään kovaa vääntöä.",
-          "link": "https://www.hs.fi/urheilu/art-2000012506606.html",
-          "published": "Mon, 28 Dec 2026 19:34:00 GMT"
+          "title": "Jääkiekko | Nuorten MM-kisojen sääntöjä muutettiin yhtäkkiä kulisseissa – tästä on kyse",
+          "summary": "Ihmetys oli suuri, kun Kansainväliseltä jääkiekkoliitolta tuli viesti kesken nuorten MM-turnauksen.",
+          "link": "https://www.hs.fi/urheilu/art-2000012507183.html",
+          "published": "Tue, 29 Dec 2026 07:33:00 GMT"
         },
         {
           "outlet": "Helsingin Sanomat",
           "lang": "fi",
-          "title": "Jääkiekko | Kiekko-Espoon vuoristorata jatkuu, Tapparan kurssi on kääntynyt",
-          "summary": "Kiekko-Espoo nousi kolmen maalin takaa tasoihin, mutta Tappara vei täydet pisteet.",
-          "link": "https://www.hs.fi/urheilu/art-2000012506711.html",
-          "published": "Mon, 28 Dec 2026 17:57:00 GMT"
-        },
-        {
-          "outlet": "Helsingin Sanomat",
-          "lang": "fi",
-          "title": "Hiihto | Ruotuväki: Tykkimies Turo Tervo hiihti vuorokaudessa 148 kilometriä taistelu­varustuksessa",
-          "summary": "Tervo ei ollut edes täysin tyytyväinen ennätykseensä, sillä hänen tavoitteenaan oli 150 kilometriä.",
-          "link": "https://www.hs.fi/urheilu/art-2000012506762.html",
-          "published": "Mon, 28 Dec 2026 16:17:00 GMT"
-        },
-        {
-          "outlet": "Helsingin Sanomat",
-          "lang": "fi",
-          "title": "SM-liiga | Tapparan suuromistaja ottaa kantaa kapinahankkeeseen",
-          "summary": "Tapparan omistajiin kuuluva Ilkka J. Kopra otti kantaa suunnitelmaan uudesta kiekkosarjasta.",
-          "link": "https://www.hs.fi/urheilu/art-2000012506317.html",
-          "published": "Mon, 28 Dec 2026 13:28:00 GMT"
-        },
-        {
-          "outlet": "Helsingin Sanomat",
-          "lang": "fi",
-          "title": "Kommentti | SM-liigan kapinaryhmä mokasi",
-          "summary": "SM-liigan kapinaryhmän anteeksipyyntö maanantaina oli yhtä laimea kuin sen aiemmin julkituodun suunnitelman konkretia, kirjoittaa urheilutoimituksen päällikkö Vesa Rantanen.",
-          "link": "https://www.hs.fi/urheilu/art-2000012505701.html",
-          "published": "Mon, 28 Dec 2026 11:45:00 GMT"
+          "title": "Jääkiekko | Oscar Hemmingiä suitsutetaan Pohjois-Amerikassa",
+          "summary": "Nuorten Leijonien Oscar Hemmingin itseluottamus on kohdallaan.",
+          "link": "https://www.hs.fi/urheilu/art-2000012506939.html",
+          "published": "Tue, 29 Dec 2026 06:29:00 GMT"
         },
         {
           "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Tennispelaaja Darjaa, 23, katseltiin alasti – ”Tällaista elämä on joka päivä”",
+          "title": "Samu, 18, nukkui jouluna kotonaan, kun puhelin soi – Sitten alkoi tapahtua: ”Neljän tunnin päästä”",
           "summary": "",
-          "link": "https://www.iltalehti.fi/tennis/a/eef5ddc9-5c45-46ff-8568-502646005d49?utm_source=rss",
-          "published": "Mon, 28 Dec 2026 22:56:15 +0200"
+          "link": "https://www.iltalehti.fi/jaakiekko/a/506ac485-e26a-4b81-a8c2-a5dbeecd78f9?utm_source=rss",
+          "published": "Tue, 29 Dec 2026 14:54:14 +0200"
         },
         {
           "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Ruotsalais­kiekkoilija syyllistyi kuuteen rikokseen neljällä eri kerralla – Passitetaan vankilaan",
+          "title": "Jokerit välttämässä putoamisen loikalla uuteen sarjaan – Kokoonpanosta kiinnostava huomio",
           "summary": "",
-          "link": "https://www.iltalehti.fi/jaakiekko/a/daeced1c-847b-4f03-abf4-cb4ff47433b8?utm_source=rss",
-          "published": "Mon, 28 Dec 2026 22:22:55 +0200"
+          "link": "https://www.iltalehti.fi/smliiga/a/8b08b6c4-56e7-4b45-938f-da652e80433a?utm_source=rss",
+          "published": "Tue, 29 Dec 2026 14:04:38 +0200"
         },
         {
           "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Suorimmat mahdolliset sanat MTV:n lähetyksessä",
+          "title": "USA uhoaa ennen Suomi-ottelua",
           "summary": "",
-          "link": "https://www.iltalehti.fi/smliiga/a/61454e2c-7d98-497a-8b14-ba1328adbb32?utm_source=rss",
-          "published": "Mon, 28 Dec 2026 21:31:37 +0200"
+          "link": "https://www.iltalehti.fi/jaakiekko/a/8da492cb-4380-453f-8737-ebc3f95a3833?utm_source=rss",
+          "published": "Tue, 29 Dec 2026 13:36:51 +0200"
         },
         {
           "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Urheilutähti virui vuoden Venäjän vankilassa – Järkyttävät yksityiskohdat julki",
+          "title": "Nuoret Leijonat testiin – Mikä on USA:n todellinen taso?",
           "summary": "",
-          "link": "https://www.iltalehti.fi/muutlajit/a/25ee8329-f9ef-402a-bc0d-f5c41c0e7e12?utm_source=rss",
-          "published": "Mon, 28 Dec 2026 21:00:11 +0200"
+          "link": "https://www.iltalehti.fi/vedonlyonti/a/a30a9997-ea7d-41aa-8a5e-b15ff9e48e55?utm_source=rss",
+          "published": "Tue, 29 Dec 2026 13:24:54 +0200"
         },
         {
           "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Ruotuväki: Kaikkien aikojen suoritus Suomen armeijassa",
+          "title": "Kylian Mbappé toi näyttelijä­rakkaansa julkisuuteen – Harvinainen yhteiskuva",
           "summary": "",
-          "link": "https://www.iltalehti.fi/talviurheilu/a/0a5f9dcf-53b3-4724-b196-34683c8d8634?utm_source=rss",
-          "published": "Mon, 28 Dec 2026 19:52:12 +0200"
+          "link": "https://www.iltalehti.fi/jalkapallo/a/65a5a649-76ca-4604-8527-3b22e0edfac3?utm_source=rss",
+          "published": "Tue, 29 Dec 2026 12:58:33 +0200"
         },
         {
           "outlet": "Iltalehti",
           "lang": "fi",
-          "title": "Norjan supermies ulos Tour de Skiltä",
+          "title": "Alisa Vainion hylkäämä valmentaja: Ilouutinen",
           "summary": "",
-          "link": "https://www.iltalehti.fi/talviurheilu/a/974d6728-ad55-4777-87ea-d5da783ff0d6?utm_source=rss",
-          "published": "Mon, 28 Dec 2026 19:28:31 +0200"
+          "link": "https://www.iltalehti.fi/yleisurheilu/a/78fad514-1b2c-46ed-9a69-c4c792313347?utm_source=rss",
+          "published": "Tue, 29 Dec 2026 12:10:05 +0200"
         },
         {
           "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "LP Kangasalan kalenterivuosi päättyi pettymykseen – Päävalmentaja katsoi tulevaisuuteen toiveikkaana",
-          "summary": "LP Kangasala oli vaikeuksissa Puijo Wolleyta vastaan.",
-          "link": "https://www.aamulehti.fi/urheilu/art-2000012506529.html",
-          "published": "Mon, 28 Dec 2026 19:19:00 GMT"
+          "title": "Kolmas peli kolmeen päivään – Ilves taistelee Spengler Cupin välieräpaikasta Davosin kanssa",
+          "summary": "Aamulehti seuraa tässä jutussa Ilveksen ja HC Davosin välistä Spengler Cupin kamppailua hetki hetkeltä.",
+          "link": "https://www.aamulehti.fi/urheilu/art-2000012507825.html",
+          "published": "Tue, 29 Dec 2026 11:13:00 GMT"
         },
         {
           "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "Tapparan luottopuolustaja pääsi nauttimaan tutussa paikassa – Jukka Rautakorvelle isot kehut",
-          "summary": "Tappara porskuttaa komeassa kahdeksan ottelun pisteputkessa. Maanantai-ilta toi 6–3-vierasvoiton Kiekko-Espoosta.",
-          "link": "https://www.aamulehti.fi/urheilu/art-2000012506375.html",
-          "published": "Mon, 28 Dec 2026 19:01:00 GMT"
+          "title": "Tappara vuokraa puolustajan Jukureihin",
+          "summary": "Iivari Räsänen viettää tammikuun Mikkelissä.",
+          "link": "https://www.aamulehti.fi/liiga/art-2000012507846.html",
+          "published": "Tue, 29 Dec 2026 11:10:00 GMT"
         },
         {
           "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "Seuranta | Kasper Simontaival sinetöi Tapparan voiton – Kiekko-Espoo heitti kovan haasteen",
-          "summary": "Aamulehti seurasi Kiekko-Espoon ja Tapparan välistä liigakamppailua hetki hetkeltä.",
-          "link": "https://www.aamulehti.fi/liiga/art-2000012504145.html",
-          "published": "Mon, 28 Dec 2026 18:38:00 GMT"
+          "title": "Nokian KrP julkaisee ison uutisen – kyse Ruotsin maajoukkueen tähdestä",
+          "summary": "Kevin Haglund on siirtymässä kesken kauden Nokian KrP:hen.",
+          "link": "https://www.aamulehti.fi/urheilu/art-2000012507650.html",
+          "published": "Tue, 29 Dec 2026 10:50:00 GMT"
         },
         {
           "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "Ilves menetti tavoittelemansa välipäivän – ”Talon tavat” tuottivat Spengler Cupissa ongelmia",
-          "summary": "Spengler Cupin lohkovoitto jäi Ilvekseltä haaveeksi. Kapteeni Jan-Mikael Järvinen on ehtinyt nähdä lähinnä jäähalleja.",
-          "link": "https://www.aamulehti.fi/liiga/art-2000012504516.html",
-          "published": "Mon, 28 Dec 2026 17:33:00 GMT"
+          "title": "Ilveksestä lähtevän Maksim Stjopinin uusi seura selvisi",
+          "summary": "Tamperelaisen uusi sopimus on kahden ja puolen vuoden mittainen.",
+          "link": "https://www.aamulehti.fi/jalkapallo/art-2000012507184.html",
+          "published": "Tue, 29 Dec 2026 09:33:00 GMT"
         },
         {
           "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "Seuranta | Ilves jäi maaleitta – Spengler Cupin lohkovoitto karkasi",
-          "summary": "Aamulehti seurasi Ilveksen ja SCL Tigersin ottelua Spengler Cupissa.",
-          "link": "https://www.aamulehti.fi/liiga/art-2000012504519.html",
-          "published": "Mon, 28 Dec 2026 16:28:00 GMT"
+          "title": "Kaksi suomalaista ulos Tour de Skiltä",
+          "summary": "Ristomatti Hakola ja Tiia Olkkonen joutuvat vetäytymään.",
+          "link": "https://www.aamulehti.fi/urheilu/art-2000012507476.html",
+          "published": "Tue, 29 Dec 2026 08:21:00 GMT"
         },
         {
           "outlet": "Aamulehti",
           "lang": "fi",
-          "title": "Hakan riveihin palaa tuttu keskikenttäpelaaja",
-          "summary": "Keskikenttäpelaaja haluaa ottaa johtavan roolin Hakan tavoitellessa paluuta pääsarjaan.",
-          "link": "https://www.aamulehti.fi/jalkapallo/art-2000012506332.html",
-          "published": "Mon, 28 Dec 2026 15:00:00 GMT"
+          "title": "Tuomariratkaisu ärsytti Tapparalle hävinneen Kiekko-Espoon päävalmentajaa",
+          "summary": "Tappara haki Espoosta 6–3-vierasvoiton. Kiekko-Espoon leirissä korpesi päätöserän tuomariratkaisu.",
+          "link": "https://www.aamulehti.fi/liiga/art-2000012506988.html",
+          "published": "Tue, 29 Dec 2026 05:30:00 GMT"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "Karl Jakob Hein tõusis Saksa kõrgliiga kümne parema mängija sekka, kuid tahab ikka enamat",
-          "summary": "Suvel Saksamaa jalgpalli kõrgliigaklubi Bremeni Werderi esiväravavahiks tõusnud Karl Jakob Hein on viimase poolaasta üle õnnelik, kuid soovib jätkuvalt enamat.",
-          "link": "https://sport.postimees.ee/8608725/karl-jakob-hein-tousis-saksa-korgliiga-kumne-parema-mangija-sekka-kuid-tahab-ikka-enamat",
-          "published": "Mon, 28 Dec 2026 22:40:00 +0200"
+          "title": "GALERII ⟩ Kadrioru staadioni legendaarne direktor Olavi Sikka läks pidulikult erru",
+          "summary": "Kadrioru staadionil 51 aastat töötanud ja viimased 41 aastat seda direktorina juhtinud Olavi Sikka läheb erru ja väljateenitud pensionile.",
+          "link": "https://sport.postimees.ee/8609112/galerii-kadrioru-staadioni-legendaarne-direktor-olavi-sikka-laks-pidulikult-erru",
+          "published": "Tue, 29 Dec 2026 14:44:50 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "Kaare ja Lill alustasid MK-etappi kahe kindla võiduga",
-          "summary": "Eesti kurlingu segapaar Karoliine Kaare ja Harri Lill alustasid täna Rootsis Göteborgis aasta viimast maailmakarikaetappi kahe veenva võiduga.",
-          "link": "https://sport.postimees.ee/8608058/kaare-ja-lill-alustasid-mk-etappi-kahe-kindla-voiduga",
-          "published": "Mon, 28 Dec 2026 20:54:00 +0200"
+          "title": "Alvar Johannes Alev Tour de Ski hirmutavast ilmateatest: värsket lund võib sadada umbes meetri jagu",
+          "summary": "Eesti murdmaasuusataja Alvar Johannes Alev läheb uue aasta esimesel päeval algavale Tour de Skile vastu kõvade treeningute pealt. Ta loodab, et eelmistest aastatest erinev ettevalmistus toob edu – eesmärk on Touri kokkuvõttes mahtuda vähemalt 20 parema sekka. Kaarte võib segi lüü",
+          "link": "https://sport.postimees.ee/8608928/alvar-johannes-alev-tour-de-ski-hirmutavast-ilmateatest-varsket-lund-voib-sadada-umbes-meetri-jagu",
+          "published": "Tue, 29 Dec 2026 11:45:00 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "JÄRELVAADATAV JA BLOGI ⟩ Aigro pääses põhivõistlusele, Vagul ja kaks superstaari piirdusid kvalifikatsiooniga",
-          "summary": "Suusahüpete Nelja hüppemäe turnee algas Oberstdorfis esmaspäevase kvalifikatsiooniga, kus Artti Aigro pääses põhivõistlusele. Duo Star ja Postimees näitavad otseülekandes tervet turneed, sealhulgas näidati esmaspäevast võistlust.",
-          "link": "https://sport.postimees.ee/8608470/jarelvaadatav-ja-blogi-aigro-paases-pohivoistlusele-vagul-ja-kaks-superstaari-piirdusid-kvalifikatsiooniga",
-          "published": "Mon, 28 Dec 2026 20:10:00 +0200"
+          "title": "Aastaga rahvusvahelisse tippu jõudnud Eesti pararatturit ootab ees tähtis teadmine",
+          "summary": "Alles mullu novembris treeneri käe all harjutama hakanud parasportlane, rattur Eliis Paas jõudis tänavu Euroopa ja maailmameistrivõistlustel esikümnesse ning kandideeris juba Eesti aasta naisparasportlase tiitlile.",
+          "link": "https://sport.postimees.ee/8608698/aastaga-rahvusvahelisse-tippu-joudnud-eesti-pararatturit-ootab-ees-tahtis-teadmine",
+          "published": "Tue, 29 Dec 2026 10:00:00 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "Toyota avaldas, millal esitleb uut WRC-autot",
-          "summary": "Toyota kinnitas, millal esitleb rahvale uut GR Celica Rally1-autot, millega hakkab võistlema tuleval autoralli MM-hooajal.",
-          "link": "https://sport.postimees.ee/8608652/toyota-avaldas-millal-esitleb-uut-wrc-autot",
-          "published": "Mon, 28 Dec 2026 18:02:23 +0200"
+          "title": "Poksiringis kõvasti tümitada saanud juutuuber kaalub karjääri lõpetamist: tervis on olulisem",
+          "summary": "Juutuuberist poksija Jake Paul kaalub pärast jõululaupäeval Cédric Doumbé vastu saadud rasket nokaudikaotust oma tulevikku poksis. Kahe aasta jooksul on Paul ringi astunud ka Anthony Joshua ja Mike Tysoni vastu.",
+          "link": "https://sport.postimees.ee/8608803/poksiringis-kovasti-tumitada-saanud-juutuuber-kaalub-karjaari-lopetamist-tervis-on-olulisem",
+          "published": "Tue, 29 Dec 2026 08:45:00 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "«Midagi on totaalselt valesti.» Juhan Luik piirdus kiirlaskumise MK-etapil 50. kohaga",
-          "summary": "Mäesuusataja Juhan Luik lõpetas Itaalias Bormios toimunud MK-etapi kiirlaskumise võistluse 50ndana.",
-          "link": "https://sport.postimees.ee/8608616/midagi-on-totaalselt-valesti-juhan-luik-piirdus-kiirlaskumise-mk-etapil-50-kohaga",
-          "published": "Mon, 28 Dec 2026 17:02:24 +0200"
+          "title": "M-Spordi tiimipealik koostööst Ott Tänakuga: mul tekkis tunne, et ma ei ole piisavalt hea",
+          "summary": "Malcolm Wilsoni asutatud M-Spordi meeskond on olnud osaline WRC-sarjas pea 30 aastat. Neist viimased kümmekond aastat ei ole läinud just eriti võidukalt. Tiimipealik Rich Millener meenutas seikasid sellest ajast, mil oma rolli on mänginud ka Ott Tänak.",
+          "link": "https://sport.postimees.ee/8608782/m-spordi-tiimipealik-koostoost-ott-tanakuga-mul-tekkis-tunne-et-ma-ei-ole-piisavalt-hea",
+          "published": "Tue, 29 Dec 2026 07:45:00 +0200"
         },
         {
           "outlet": "Postimees",
           "lang": "et",
-          "title": "Euroopa meistri jõulude kohutav pööre: selgroolüli murd, mille tagajärg võinuks olla veel hullem",
-          "summary": "Hispaanlasest keskmaajooksja Adrian Beni jõululaupäev lõppes haiglavoodis, kus tal diagnoositi selgroolüli murd.",
-          "link": "https://sport.postimees.ee/8608548/euroopa-meistri-joulude-kohutav-poore-selgrooluli-murd-mille-tagajarg-voinuks-olla-veel-hullem",
-          "published": "Mon, 28 Dec 2026 16:06:36 +0200"
+          "title": "OTSEÜLEKANNE JA -BLOGI ⟩ Mida suudab Artti Aigro nelja hüppemäe turnee põhivõistlusel?",
+          "summary": "Suusahüpete nelja hüppemäe turnee jätkub Oberstdorfis teisipäevase põhivõistlusega, kuhu teiste seas pääses ka Artti Aigro. Duo Star ja Postimees näitavad otseülekandes tervet turneed, sealhulgas teisipäeval kell 17.30 algavat võistlust.",
+          "link": "https://sport.postimees.ee/8608710/otseulekanne-ja-blogi-mida-suudab-artti-aigro-nelja-huppemae-turnee-pohivoistlusel",
+          "published": "Tue, 29 Dec 2026 07:15:00 +0200"
+        },
+        {
+          "outlet": "Õhtuleht",
+          "lang": "et",
+          "title": "Söömishäired sundisid Prantsusmaa tippsuusataja mitmeks kuuks haiglasse: „Ma ei tundnud ennast enam ära.“",
+          "summary": "Prantsusmaa murdmaasuusataja Leonie Perry (22) pandi suvel sunniviisiliselt psühhiaatriakliinikusse.",
+          "link": "https://www.ohtuleht.ee/sport/1174726/soomishaired-sundisid-prantsusmaa-tippsuusataja-mitmeks-kuuks-haiglasse-ma-ei-tundnud-ennast-enam-ara-",
+          "published": "Tue, 29 Dec 2026 08:38:12 GMT"
         },
         {
           "outlet": "Õhtuleht",
@@ -760,14 +759,6 @@
           "summary": "Põhja suusaalade maailmameistrivõistlused ei jõua esimest korda enam kui 50 aasta jooksul Eesti telelevisse. Kuigi mõni leiab, et ülekannete publikuni toomise eest peaks vastutama kohalik suusaliit, siis alaliidu tegevjuht Kristjan Koll selle mõttega päri ei ole.",
           "link": "https://www.ohtuleht.ee/sport/1174684/miks-ei-toeta-suusaliit-mmi-ulekandeoiguste-ostmist-see-ju-tahendaks-et-votame-sportlastelt-raha-ara",
           "published": "Mon, 28 Dec 2026 15:26:52 GMT"
-        },
-        {
-          "outlet": "Õhtuleht",
-          "lang": "et",
-          "title": "Taas Eesti värvides kombe selga tõmmanud Luik jäi sedapuhku punktikohast kaugele: midagi on totaalselt valesti",
-          "summary": "11 päeva tagasi MK-sarjas karjääri esimese punkti teeninud mäesuusataja Juhan Luik pidi Bormio kiirlaskumisel leppima lõpetajatest viimase kohaga.",
-          "link": "https://www.ohtuleht.ee/sport/1174682/taas-eesti-varvides-kombe-selga-tommanud-luik-jai-sedapuhku-punktikohast-kaugele-midagi-on-totaalselt-valesti",
-          "published": "Mon, 28 Dec 2026 14:10:00 GMT"
         }
       ]
     },
@@ -826,6 +817,30 @@
         {
           "outlet": "Helsingin Sanomat",
           "lang": "fi",
+          "title": "Shoppailu | Vaatteita esittelevät verkko­kaupassa mallit, jotka kerrotaan tekoälyllä luoduiksi",
+          "summary": "H&amp;M luo ihmismalleista ”digitaalisia kaksosia” muotikuviinsa. Zalando ei merkitse tekoälyllä tuotettuja kuviaan, Prisma merkitsee. Tekoäly mullistaa paitsi mallien myös valokuvaajien työn.",
+          "link": "https://www.hs.fi/popkulttuuri/art-2000012493514.html",
+          "published": "Tue, 29 Dec 2026 12:17:00 GMT"
+        },
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
+          "title": "Musiikki | Nuoret löysivät cd-levyt, joiden myynti kasvaa Suomessa ja Yhdysvalloissa",
+          "summary": "Cd-levyjen myynti on kasvanut Suomen suurimmassa levykauppaketjussa tuntuvasti. Fyysiset levyt käyvät kaupaksi myös muualla länsimaissa.",
+          "link": "https://www.hs.fi/popkulttuuri/art-2000012504965.html",
+          "published": "Tue, 29 Dec 2026 11:40:00 GMT"
+        },
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
+          "title": "Musiikki | Lenni-Kalle Taipale luuli menettäneensä kykynsä säveltää, kunnes tapasi idolinsa",
+          "summary": "Lenni-Kalle Taipale ei mielestään enää osannut säveltää. Sitten nuoruuden idoli tarjoutui soittamaan pianistin levyllä, jos ”uusi materiaali on tarpeeksi laadukasta”.",
+          "link": "https://www.hs.fi/popkulttuuri/art-2000012465198.html",
+          "published": "Tue, 29 Dec 2026 04:00:00 GMT"
+        },
+        {
+          "outlet": "Helsingin Sanomat",
+          "lang": "fi",
           "title": "Parisuhde | Eroon Tinderistä! Rakkaus löytyy kulttuuririennoista, pariskunnat kertovat",
           "summary": "Taidetapahtumissa ihmiset ovat kiinnostuneita uusista kokemuksista – mutta ehkä myös uusista ihmisistä. Rakkaus voi löytyä Purple Rainin juhlanäytöksestä, drag-keikalta tai zombiroolipelistä.",
           "link": "https://www.hs.fi/kulttuuri/art-2000012377176.html",
@@ -848,28 +863,44 @@
           "published": "Mon, 28 Dec 2026 13:49:00 GMT"
         },
         {
-          "outlet": "Helsingin Sanomat",
-          "lang": "fi",
-          "title": "Televisio | Neljä uutuusohjelmaa, jotka saamme ruutuun tällä viikolla",
-          "summary": "Pate Mustajärven muisto-ohjelma käynnistää vuoden viimeisen viikon. Odotetut uudet jaksot Blue Lights -sarjasta alkavat.",
-          "link": "https://www.hs.fi/popkulttuuri/art-2000012494826.html",
-          "published": "Mon, 28 Dec 2026 08:56:00 GMT"
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "NÜÜD JUPITERIS ⟩ Piip ja Tuut ehk kaks pereklouni, kes ise kunagi perega kodus pole",
+          "summary": "Eile ETV2 eetris tele-esilinastuse saanud portreedokk «Minu pere ja muud klounid» näitab, et Piip ja Tuut ei ole lihtsalt lavafiguurid. Need tegelaskujud on hoopis Haide Männamäe ja Toomas Trossi esimesed ja õigupoolest kõige tähtsamad lapsed.​ Film on nüüd vaadatav Jupiteris.",
+          "link": "https://kultuur.postimees.ee/8609076/nuud-jupiteris-piip-ja-tuut-ehk-kaks-pereklouni-kes-ise-kunagi-perega-kodus-pole",
+          "published": "Tue, 29 Dec 2026 13:08:08 +0200"
         },
         {
-          "outlet": "Helsingin Sanomat",
-          "lang": "fi",
-          "title": "10 kysymystä | Milloin suomalaisuutesi paljastuu, Jessica Grabowsky?",
-          "summary": "Uudessa elokuvaroolissaan Jessica Grabowsky pääsee purkamaan naisten raivoa, jolle on yhteiskunnassa hänen mielestään liian vähän tilaa.",
-          "link": "https://www.hs.fi/popkulttuuri/art-2000012496496.html",
-          "published": "Mon, 28 Dec 2026 08:00:00 GMT"
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "INTERVJUU ⟩ Ott Maaten: minu suhted kultuuriministriga olid kehvad ja teravad",
+          "summary": "Estonia peadirektori Ott Maateni sõnul oli ta kultuuriministrile ebamugav juht, sest nõudis paremat rahastust ja juurdeehitise rajamist, et Estonia saaks kasvada kaasaegseks muusikateatriks.",
+          "link": "https://kultuur.postimees.ee/8609036/intervjuu-ott-maaten-minu-suhted-kultuuriministriga-olid-kehvad-ja-teravad",
+          "published": "Tue, 29 Dec 2026 12:58:48 +0200"
         },
         {
-          "outlet": "Helsingin Sanomat",
-          "lang": "fi",
-          "title": "Puheenvuoro | ”Suomi tekee kotouttamisessa virheen”, sanoo Yaseen Ghaleb",
-          "summary": "Koulutetutkin maahanmuuttajat joutuvat Suomessa aloittamaan usein lähes nollasta, sanoo kirjailija Yaseen Ghaleb.",
-          "link": "https://www.hs.fi/kulttuuri/art-2000012469869.html",
-          "published": "Sun, 27 Dec 2026 19:00:00 GMT"
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "MUUTUSTE TUULED ⟩ Teateri Elektron.art juhid panevad ameti maha",
+          "summary": "Erateatri Elektron.art kunstiline juht Hendrik Kaljujärv ja tegevjuht Kaie Olmre loobuvad ametist ning annavad teatri juhtimise jaanuarist üle uutele inimestele. Muutuvad nii senine juhtimisstruktuur, teatri kontseptsioon kui ka asukoht, sest teater võtab ette kolimise.",
+          "link": "https://kultuur.postimees.ee/8608973/muutuste-tuuled-teateri-elektron-art-juhid-panevad-ameti-maha",
+          "published": "Tue, 29 Dec 2026 12:04:50 +0200"
+        },
+        {
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "Kus saab aastavahetust meeleolukalt vastu võtta ja kus mitte",
+          "summary": "Aastavahetus läheneb nagu paratamatus ja on aeg teada anda, mis sel puhul teoksil. Seda kõike on küll rohkem, kui nõder sulg kanda jõuab, aga midagi ta siiski jõuab.",
+          "link": "https://kultuur.postimees.ee/8609012/kus-saab-aastavahetust-meeleolukalt-vastu-votta-ja-kus-mitte",
+          "published": "Tue, 29 Dec 2026 12:02:10 +0200"
+        },
+        {
+          "outlet": "Postimees",
+          "lang": "et",
+          "title": "Estonia uus peadirektor leitakse avaliku konkursiga, seadus läheb muutmisele",
+          "summary": "Rahvusooper Estonia kunstiline juht, peadirigent Arvo Volmer jätkab praegu ametis. Rahvusooperi seadus vajab nõukogu esimehe sõnul tervikuna ülevaatamist.",
+          "link": "https://kultuur.postimees.ee/8608823/estonia-uus-peadirektor-leitakse-avaliku-konkursiga-seadus-laheb-muutmisele",
+          "published": "Tue, 29 Dec 2026 08:31:00 +0200"
         },
         {
           "outlet": "Postimees",
@@ -878,46 +909,6 @@
           "summary": "Rahvusooper Estonia nõukogu tagandas esmaspäeval peadirektor Ott Maateni.",
           "link": "https://kultuur.postimees.ee/8608504/estonia-noukogu-vabastas-rahvusooperi-peadirektori-ametist",
           "published": "Mon, 28 Dec 2026 19:06:59 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "AASTAVAHETUSE TELERALLI ⟩ Võrdleme nelja suurema kanali programmi südaööni ja pärast sedagi",
-          "summary": "Nagu ikka, läheb vana-aastaõhtul käima telekanalite mitmevõistlus, kus auhinnaks on vaataja aeg. Kavas on nii vanu häid klassikuid, suurejoonelisi kontserte kui ka värsket huumorit, millega lõppevale aastale joon alla tõmmata.",
-          "link": "https://kultuur.postimees.ee/8608350/aastavahetuse-teleralli-vordleme-nelja-suurema-kanali-programmi-sudaooni-ja-parast-sedagi",
-          "published": "Mon, 28 Dec 2026 06:19:00 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "Mis meid rõõmustas, erutas ja ehmatas: kultuuriaasta 50 kõige loetumat lugu",
-          "summary": "Aasta jooksul toimunud hüvastijätud suurkujudega, üllatuslikud avastused, vaimustavad kontserdid ja tulised vaidlused – 2026. aasta pakkus kultuuris küllaga nii rõõmu kui ka põhjust muretsemiseks. Vaatasime tagasi lõppevale aastale ja reastasime poolsada kultuurilugu, mis Postime",
-          "link": "https://kultuur.postimees.ee/8607863/mis-meid-roomustas-erutas-ja-ehmatas-kultuuriaasta-50-koige-loetumat-lugu",
-          "published": "Sun, 27 Dec 2026 16:19:34 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "TALLINNA KINODE LOOD ⟩ Esimene võte: «Mu elu on kino, mustvalge film!»",
-          "summary": "Kas käite sageli kinos? Ma ei tea, kui tihti, aga PÖFFi seanssidele polnud pileteid saada. Täna räägin hoopis majadest, kus meile filme näidatakse. Õigemini näidati, sest Apollo ja Coca-Cola Plaza meid praegu suurt ei huvita. Jätame need tulevastele põlvedele. Alustame kinodest, ",
-          "link": "https://kultuur.postimees.ee/8599752/tallinna-kinode-lood-esimene-vote-mu-elu-on-kino-mustvalge-film",
-          "published": "Sun, 27 Dec 2026 12:55:31 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "Parim jõuluturg asub Innsbruckis!",
-          "summary": "Jõuluturu korraldamise retsept tundub lihtne: püstitada puust majakesed, riputada üles valgusketid, panna mängima jõulumuusika, müüa kuuma jooki ja midagi magusat. Mis teeb aga ühest jõuluturust päriselt erilise, maagilise ja õige?",
-          "link": "https://kultuur.postimees.ee/8605653/parim-jouluturg-asub-innsbruckis",
-          "published": "Sun, 27 Dec 2026 10:58:27 +0200"
-        },
-        {
-          "outlet": "Postimees",
-          "lang": "et",
-          "title": "UUDISNÄDAL ⟩ Vene tiibrakett jõudis Soome ja eestlased ostsid olulise ettevõtte tagasi",
-          "summary": "Postimehe toimetuste kokkuvõte nädala tähtsamatest uudistest.",
-          "link": "https://www.postimees.ee/8606989/uudisnadal-vene-tiibrakett-joudis-soome-ja-eestlased-ostsid-olulise-ettevotte-tagasi",
-          "published": "Sun, 27 Dec 2026 05:26:00 +0200"
         },
         {
           "outlet": "Õhtuleht",
